@@ -42,7 +42,7 @@ There is a quick way to output controllers results (or errors) without need to u
 $this->outputJSON(array("var" => "val"));
 
 // {"status": "error", "message": "Hello", "params": { "param": "value" }, "time": 123456789}
-$this->errorJSON("Hello", "value");
+$this->errorJSON("Hello", array("param" => "value"));
 ````
 
 **Note** Script will die after executing outputJSON / errorJSON methods. They are also cleaning buffer by ``ob_clean();``
